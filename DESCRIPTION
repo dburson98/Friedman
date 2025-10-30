@@ -6,8 +6,8 @@ Authors@R:
 Description: Helper functions for quick exploratory analysis and simple
     modeling demos used in coursework.
 License: MIT + file LICENSE
-URL: https://github.com/drewburson80/Friedman
-BugReports: https://github.com/drewburson80/Friedman/issues
+URL: https://github.com/dburson98/Friedman
+BugReports: https://github.com/dburson98/Friedman/issues
 Depends: 
     R (>= 3.1.2)
 Imports: 
